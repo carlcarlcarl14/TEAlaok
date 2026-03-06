@@ -1,0 +1,41 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+vendor/
+node_modules/
+
+# Build/cache/temp
+dist/
+build/
+tmp/
+temp/
+cache/
+.cache/
+*.tmp
+
+# Test/coverage artifacts
+coverage/
+.phpunit.result.cache
+
+# Runtime/session uploads generated locally (keep directory structure if needed)
+storage/
+uploads/

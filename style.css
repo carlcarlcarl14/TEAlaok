@@ -1,0 +1,1098 @@
+
+body{
+   background-color: f1fbff;
+   font-family: sans-serif;
+}
+
+body.signup-page{
+   background-image: url('milktea.avif');
+   background-size: cover;
+   background-position: fixed;
+   background-repeat: no-repeat;
+}
+
+.form_log{
+   background-color: #f7f7f7bb;
+}
+
+.form-container{
+   max-width: 600px;
+   margin: 40px auto;
+   padding: 50px;
+   box-shadow: rgba(100,100,111,0.2) 0px 7px 29px 0px;
+   border-radius: 10px;
+}
+.form-group{
+   margin-bottom: 20px;
+}
+
+.section-padding{
+   padding: 100px 0;
+}
+/*navbar*/
+
+.navbar{
+   padding:auto;
+}
+.navbar-nav li {
+   padding-right: 20px;
+}
+.navbar-nav li:hover a {
+   background-color: black;
+   color: rgb(255, 232, 29);
+   border-radius: 10px;
+}
+
+/*search bar*/
+.search-box:hover > .search-text{
+   width: 150px;
+   padding: 0 6px;
+}
+.search-btn{
+   color: black;
+   float: right;
+   width: 40px;
+   height: 40px;
+   border-radius: 50%;
+   background: linear-gradient(red,gold,orange);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.search-text{
+   border: none;
+   background: white;
+   outline: none;
+   float: left;
+   padding: 0;
+   color: black;
+   font-size: 16px;
+   transition: 0.4s;
+   line-height: 33px;
+   width:0;
+
+}
+
+
+
+/*carousel*/
+.carousel-item{
+   height: 100vh;
+   min-height: 300px;
+}
+.carousel-caption{
+   bottom: 220px;
+   z-index: 2;
+}
+.carousel-caption h5{
+   font-size: 45px;
+   text-transform: uppercase;
+   letter-spacing: 2px;
+   margin-top: 25px;
+}
+.carousel-caption p{
+   width: 60%;
+   margin: auto;
+   font-size: 18px;
+   line-height: 1.9;
+}
+.navbar-nav a{
+   font-size: 15px;
+   font-weight: 500;
+}
+.w-100{
+   height: 100vh;
+}
+
+.font-title{
+   font-family: mv boli;
+
+}
+
+/*home*/
+.home h1{
+   font-size: 55px;
+}
+.home img{
+   height: 500px;
+}
+/*best sellers*/
+.best-sellers h1{
+   font-size: 55px;
+}
+.best-sellers img{
+   box-shadow:0 0 10px rgba(0, 0, 0, 0.5);
+}
+.best-sellers a{
+   width: 20%;
+}
+
+/*about*/
+.about h1{
+   font-size: 55px;
+}
+.about img{
+   height: 500px;
+}
+
+/*products*/
+.products h1{
+   font-size: 55px;
+}
+.products .card{
+   border-radius: 8px;
+   box-shadow:0 0 10px rgba(0, 0, 0, 0.2);
+}
+.products .card img{
+   transition: 0.3s;
+   object-fit: cover;
+   object-position: center;
+   width: 100%;
+   height: 190px;
+}
+.products .card:hover img{
+   transform: scale(1.1);
+}
+
+.products .card .icon-heart{
+   position: absolute;
+   float: right;
+   right: -8px;
+   font-size: 25px; 
+   transition: 0.3s;
+   opacity: 0;
+}
+.products .card:hover .icon-heart{
+   position: absolute;
+   float: right;
+   right: 20px;
+   opacity: 1;
+}
+.products .card .icon-heart:hover{
+   color: yellow;
+}
+
+.products .card .icon-star i{
+   cursor: pointer;
+   text-shadow: 0 0 6px;
+   transition: 0.2s;
+
+}
+
+/*review*/
+/* .review.review .card{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+   border-radius: 8px;
+   height: 750px;
+}
+.review h1{
+   font-size: 55px;
+}
+.review .card .review-profile{
+   transition: 0.3s;
+   position: relative;
+}
+.review .card:hover .review-profile{
+   transform: translateY(-60px);
+}
+.review .card .review-profile img{
+   height: 250px;
+   object-fit: cover;
+   object-position: center;
+   border: 5px solid #ffe600;
+}
+.review .card .card-body .card-title{
+   margin-top: -15px;
+   margin-bottom: -3px;
+   transition: 0.3s;
+}
+.review .card:hover .card-body .card-title{
+   transform: translateY(-50px);
+   width: 100%;
+}
+
+.review .card .card-body .review-icon{
+   transition: 0.3s;
+}
+.review .card:hover .card-body .review-icon {
+   transform: translateY(-30px);
+}
+.review .card .card-body .review-social i{
+   opacity: 0;
+   cursor: pointer;
+   transition: 0.3s;
+   font-size: 15px;
+}
+.review .card:hover .card-body .review-social i{
+   transform: translateY(-15px);
+   opacity: 1;
+}
+.review .card .card-body .card-text{
+   transition: 0.3s;
+}
+.review .card:hover .card-body .card-text{
+   margin-top: 5px;
+} */
+
+/*order*/
+.order{
+   height: 100vh;
+   background-position: center;
+   background-size: cover;
+}
+.order h1{
+   font-size: 55px;
+}
+.order .input p{
+  margin-bottom: -1px;
+}
+.order .input input{
+   width: 100%;
+   height: 35px;
+   padding: 0 10px;
+   border: 2px solid #cccccc;
+   background: #eeeeee;
+   outline: none;
+   border-radius: 3px;
+}
+.order .input input:focus{
+   border: 2px solid yellow;
+}
+
+/*team*/
+.team{
+   margin-left: auto;
+   margin-right: auto;
+}
+.team h1{
+   font-size: 55px;
+}
+.team .card .profile img{
+   width: 200px;
+   height: 200px;
+   object-fit: cover;
+   object-position: center;
+   cursor: pointer;
+   box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+   z-index: 2;
+   transition: 0.4s;
+}
+.team .card:hover img{
+   border-radius: 20px;
+   margin-top: -100px;   
+}
+.team .card .card-body{
+   position: absolute;
+   top: 20%;
+   transition: 0.4s;
+   opacity: 0;
+   text-align: center;
+}
+.team .card:hover .card-body{
+   top: 35%;
+   opacity: 1;
+}
+
+
+.team .card{
+   width: 240px;
+   height: 235px;
+   border-radius: 50%;
+   box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+   transition: 0.4s;
+}
+.team .card:hover{
+   border-radius: 20px;
+   height: 320px;
+}
+
+/*Responsive Css*/
+/* TABLET */
+@media only screen and (min-width: 768px) and (max-width: 991px){
+   .carousel-caption{
+      bottom: 370px;
+   }
+   .carousel-caption p{
+      width: 100%;
+   }
+
+   /*search*/
+   .search-box{
+    position: absolute;
+    top: 15px;
+    left: 46%;
+    z-index: 3;
+   }
+   .search-box:hover > .search-text{
+      width: 180px;
+      padding: 0 6px;
+   }
+   .search-btn{
+      color: black;
+      float: right;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(red,gold,orange);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+   }
+   .search-text{
+      border: none;
+      background: white;
+      outline: none;
+      float: right;
+      padding: 0;
+      color: black;
+      font-size: 16px;
+      transition: 0.4s;
+      line-height: 38px;
+      width:0;
+   
+      }
+      /*home*/
+      .home h1{
+      font-size: 55px;
+      }
+      .home img{
+         height: 350px;
+      }
+      
+      /*best sellers*/
+      .best-sellers h1{
+      font-size: 55px;
+      }
+      .best-sellers img{
+      box-shadow:0 0 10px rgba(0, 0, 0, 0.5);
+      height: 200px;
+      }
+      .best-sellers a{
+         width: 25%;
+      }
+      /*about*/
+      .about h1{
+      font-size: 55px;
+      }
+      .about img{
+         height: 400px;
+      }
+      /*products*/
+      .products h1{
+      font-size: 55px;
+      }
+      .products .card{
+      border-radius: 8px;
+      box-shadow:0 0 10px rgba(0, 0, 0, 0.2);
+      }
+      .products .card img{
+      transition: 0.3s;
+      object-fit: cover;
+      object-position: center;
+      width: 93%;
+      height: 300px;
+      padding-top: 8px;
+      }
+      .products .card:hover img{
+      transform: scale(1.1);
+      }
+   
+      .products .card .icon-heart{
+      position: absolute;
+      float: right;
+      right: -8px;
+      font-size: 25px; 
+      transition: 0.3s;
+      opacity: 0;
+      
+      }
+      .products .card:hover .icon-heart{
+      position: absolute;
+      float: right;
+      right: 20px;
+      opacity: 1;
+      }
+      .products .card .icon-heart:hover{
+      color: yellow;
+      }
+   
+      .products .card .icon-star i{
+      cursor: pointer;
+      text-shadow: 0 0 6px;
+      transition: 0.2s;
+      }
+   
+      /*review*/
+      /* .review .card{
+         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+         border-radius: 8px;
+      }
+      .review h1{
+         font-size: 55px;
+      }
+      .review .card .review-profile{
+         transition: 0.3s;
+         position: relative;
+      }
+      .review .card:hover .review-profile{
+         transform: translateY(-60px);
+      }
+      .review .card .review-profile img{
+         height: 300px;
+         object-fit: cover;
+         object-position: center;
+         border: 5px solid #ffe600;
+      }
+      .review .card .card-body .card-title{
+         margin-top: -15px;
+         margin-bottom: -3px;
+         transition: 0.3s;
+      }
+      .review .card:hover .card-body .card-title{
+         transform: translateY(-50px);
+         width: 100%;
+      }
+   
+      .review .card .card-body .review-icon{
+         transition: 0.3s;
+      }
+      .review .card:hover .card-body .review-icon {
+         transform: translateY(-30px);
+      }
+      .review .card .card-body .review-social i{
+         opacity: 0;
+         cursor: pointer;
+         transition: 0.3s;
+         font-size: 15px;
+      }
+      .review .card:hover .card-body .review-social i{
+         transform: translateY(-15px);
+         opacity: 1;
+      }
+      .review .card .card-body .card-text{
+      transition: 0.3s;
+      }
+      .review .card:hover .card-body .card-text{
+      margin-top: 5px;
+      } */
+   
+      /*order*/
+      .order img{
+         height: 300px;
+      }
+      .order h1{
+      font-size: 55px;
+      }
+      .order .input p{
+         margin-bottom: -1px;
+         margin-left: auto;
+         margin-right: auto;
+      }
+      .order .input input{
+         width: 100%;
+         height: 35px;
+         padding: 0 10px;
+         border: 2px solid #cccccc;
+         background: #eeeeee;
+         outline: none;
+         border-radius: 3px;
+         margin-left: auto;
+         margin-right: auto;
+      }
+      .order .input input:focus{
+         border: 2px solid yellow;
+      }
+      .order a{
+         margin-left: 40%;
+         margin-right: auto;
+      }
+
+      /*team*/
+      .team h1{
+         font-size: 55px;
+      }
+      .team .card .profile img{
+         width: 200px;
+         height: 200px;
+         object-fit: cover;
+         object-position: center;
+         cursor: pointer;
+         box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+         z-index: 2;
+         transition: 0.4s;
+      }
+      .team .card:hover img{
+         border-radius: 20px;
+         margin-top: -100px;   
+      }
+      .team .card .card-body{
+         position: absolute;
+         top: 20%;
+         transition: 0.4s;
+         opacity: 0;
+      }
+      .team .card:hover .card-body{
+         top: 35%;
+         opacity: 1;
+      }
+   
+   
+      .team .card{
+         width: 240px;
+         height: 235px;
+         border-radius: 50%;
+         box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+         transition: 0.4s;
+         margin-left: auto;
+         margin-right: auto;
+      }
+      .team .card:hover{
+         border-radius: 20px;
+         height: 320px;
+      }
+   
+}
+
+/* MOBILE DEVICE */
+@media only screen and (max-width: 767px){
+   .navbar-nav{
+      text-align: center;
+   }
+   .carousel-caption{
+      bottom: 125px;
+   }
+   .carousel-caption h5{
+      font-size: 17px;
+   }
+   .carousel-caption a{
+      padding: 10px 15px;
+   }
+   .carousel-caption p{
+      width: 100%;
+      line-height: 1.6;
+      font-size: 12px;
+   }
+   /*search*/
+   .search-box{
+      position: absolute;
+      top: 15px;
+      left: 46%;
+      z-index: 3;
+     }
+     .search-box:hover > .search-text{
+        width: 180px;
+        padding: 0 6px;
+     }
+     .search-btn{
+        color: black;
+        float: right;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: linear-gradient(red,gold,orange);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+     }
+     .search-text{
+        border: none;
+        background: white;
+        outline: none;
+        float: right;
+        padding: 0;
+        color: black;
+        font-size: 16px;
+        transition: 0.4s;
+        line-height: 38px;
+        width:0;
+     
+     }
+   /*home*/
+   .home h1{
+   font-size: 55px;
+   }
+   .home img{
+      height: 300px;
+   }
+   /*best sellers*/
+   .best-sellers h1{
+   font-size: 55px;
+   }
+   .best-sellers a{
+      width: 25%;
+   }
+   .best-sellers img{
+   box-shadow:0 0 10px rgba(0, 0, 0, 0.5);
+   height: 200px;
+   }
+
+   /*about*/
+   .about h1{
+   font-size: 55px;
+   }
+   .about img{
+      height: 300px;
+   }
+
+   /*products*/
+   .products h1{
+   font-size: 55px;
+   }
+   .products .card{
+   border-radius: 8px;
+   box-shadow:0 0 10px rgba(0, 0, 0, 0.2);
+   }
+   .products .card img{
+   transition: 0.3s;
+   object-fit: cover;
+   object-position: center;
+   width: 93%;
+   height: 200px;
+   padding-top: 8px;
+   }
+   .products .card:hover img{
+   transform: scale(1.1);
+   }
+
+   .products .card .icon-heart{
+   position: absolute;
+   float: right;
+   right: -8px;
+   font-size: 25px; 
+   transition: 0.3s;
+   opacity: 0;
+   
+   }
+   .products .card:hover .icon-heart{
+   position: absolute;
+   float: right;
+   right: 20px;
+   opacity: 1;
+   }
+   .products .card .icon-heart:hover{
+   color: yellow;
+   }
+
+   .products .card .icon-star i{
+   cursor: pointer;
+   text-shadow: 0 0 6px;
+   transition: 0.2s;
+   }
+
+   /*review*/
+   /* .review .card{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+   border-radius: 8px;
+   }
+   .review h1{
+   font-size: 55px;
+   }
+   .review .card .review-profile{
+   transition: 0.3s;
+   position: relative;
+   }
+   .review .card:hover .review-profile{
+   transform: translateY(-60px);
+   }
+   .review .card .review-profile img{
+   height: 450px;
+   object-fit: cover;
+   object-position: center;
+   border: 5px solid #ffe600;
+   }
+   .review .card .card-body .card-title{
+   margin-top: -15px;
+   margin-bottom: -3px;
+   transition: 0.3s;
+   }
+   .review .card:hover .card-body .card-title{
+   transform: translateY(-50px);
+   width: 100%;
+   }
+
+   .review .card .card-body .review-icon{
+   transition: 0.3s;
+   }
+   .review .card:hover .card-body .review-icon {
+   transform: translateY(-30px);
+   }
+   .review .card .card-body .review-social i{
+   opacity: 0;
+   cursor: pointer;
+   transition: 0.3s;
+   font-size: 15px;
+   }
+   .review .card:hover .card-body .review-social i{
+   transform: translateY(-15px);
+   opacity: 1;
+   }
+   .review .card .card-body .card-text{
+   transition: 0.3s;
+   }
+   .review .card:hover .card-body .card-text{
+   margin-top: 5px;
+   } */
+
+   /*order*/
+   .order{
+   background-image: url('');
+   height: 100vh;
+   background-position: center;
+   background-size: cover;
+   }
+   .order h1{
+   font-size: 55px;
+   }
+   .order img{
+      height: 100%;
+   }
+   .order .input p{
+  margin-bottom: -1px;
+  margin-left: 20%;
+   margin-right: 20%;
+   }
+   .order .input input{
+   width: auto;
+   height: 35px;
+   padding: 0 10px;
+   border: 2px solid #cccccc;
+   background: #eeeeee;
+   outline: none;
+   border-radius: 3px;
+   margin-left: 20%;
+   margin-right: 20%;
+   }
+   .order .input input:focus{
+   border: 2px solid yellow;
+   }
+   .order a{
+   margin-left: 38%;
+   margin-right: 38%;
+   }
+
+   /*team*/
+   .team h1{
+   font-size: 55px;
+   }
+   .team .card .profile img{
+   width: 200px;
+   height: 200px;
+   object-fit: cover;
+   object-position: center;
+   cursor: pointer;
+   box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+   z-index: 2;
+   transition: 0.4s;
+   }
+   .team .card:hover img{
+   border-radius: 20px;
+   margin-top: -100px;   
+   }
+   .team .card .card-body{
+      position: absolute;
+      top: 20%;
+      transition: 0.4s;
+      opacity: 0;
+   }
+   .team .card:hover .card-body{
+      top: 35%;
+      opacity: 1;
+   }
+
+
+   .team .card{
+      width: 240px;
+      height: 235px;
+      border-radius: 50%;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+      transition: 0.4s;
+      margin-left: auto;
+      margin-right: auto;
+   }
+   .team .card:hover{
+      border-radius: 20px;
+      height: 320px;
+   }
+
+}
+/* EXTRA SMALL DEVICE */
+@media only screen and (max-width: 360px){
+   .navbar-nav{
+      text-align: center;
+   }
+   .carousel-caption{
+      bottom: 100px;
+   }
+   .carousel-caption h5{
+      font-size: 30px;
+   }
+   .carousel-caption a{
+      padding: 5px 5px;
+
+   }
+   .carousel-caption p{
+      margin-top: 15px;
+      width: 100%;
+      line-height: 1.6;
+      font-size: 12px;
+   }
+   .search-box{
+      position: absolute;
+      top: 386px;
+      left: 18%;
+      z-index: 3;
+   }
+   .search-box:hover > .search-text{
+      width: 250px;
+      padding: 0 6px;
+   }
+   .search-btn{
+      color: black;
+      float: left;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(red,gold,orange);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-left: -65px;
+   }
+   .search-text{
+      border: none;
+      background: rgb(209, 202, 202);
+      outline: none;
+      float: right;
+      padding: 0;
+      color: black;
+      font-size: 16px;
+      transition: 0.4s;
+      line-height: 38px;
+      width:0;
+      margin-left: -15px;
+   }
+   
+   /*home*/
+   .home h1{
+   font-size: 40px;
+   text-align: center;
+   width: 100%;
+   margin-bottom: 50px;
+   }
+   .home p{
+      margin-bottom: 30px;
+   }
+   .home a{
+      display: flex;
+      justify-content: center;
+      margin-left: auto;
+      margin-right: auto;
+      width: 40%;
+   }
+   .home img{
+      height: 200px;
+   }
+   /*best sellers*/
+   .best-sellers h1{
+   font-size: 40px;
+   }
+   .best-sellers a{
+      width: 40%;
+
+   }
+   .best-sellers img{
+   box-shadow:0 0 10px rgba(0, 0, 0, 0.5);
+   height: 100px;
+   }
+
+   /*about*/
+   .about h1{
+   font-size: 40px;
+   }
+   .about img{
+      height: 200px;
+   }
+
+   /*products*/
+   .products h1{
+   font-size: 40px;
+   }
+   .products .card{
+   border-radius: 8px;
+   box-shadow:0 0 10px rgba(0, 0, 0, 0.2);
+   }
+   .products .card img{
+   transition: 0.3s;
+   object-fit: cover;
+   object-position: center;
+   width: 93%;
+   height: 100px;
+   padding-top: 8px;
+   }
+   .products .card:hover img{
+   transform: scale(1.1);
+   }
+
+   .products .card .icon-heart{
+   position: absolute;
+   float: right;
+   right: -8px;
+   font-size: 25px; 
+   transition: 0.3s;
+   opacity: 0;
+   
+   }
+   .products .card:hover .icon-heart{
+   position: absolute;
+   float: right;
+   right: 20px;
+   opacity: 1;
+   }
+   .products .card .icon-heart:hover{
+   color: yellow;
+   }
+
+   .products .card .icon-star i{
+   cursor: pointer;
+   text-shadow: 0 0 6px;
+   transition: 0.2s;
+   }
+
+   /*review*/
+   /* .review .card{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+   border-radius: 8px;
+   }
+   .review h1{
+   font-size: 40px;
+   }
+   .review .card .review-profile{
+   transition: 0.3s;
+   position: relative;
+   }
+   .review .card:hover .review-profile{
+   transform: translateY(-60px);
+   }
+   .review .card .review-profile img{
+   height: 320px;
+   object-fit: cover;
+   object-position: center;
+   border: 5px solid #ffe600;
+   }
+   .review .card .card-body .card-title{
+   margin-top: -15px;
+   margin-bottom: -3px;
+   transition: 0.3s;
+   }
+   .review .card:hover .card-body .card-title{
+   transform: translateY(-50px);
+   width: 100%;
+   }
+
+   .review .card .card-body .review-icon{
+   transition: 0.3s;
+   }
+   .review .card:hover .card-body .review-icon {
+   transform: translateY(-30px);
+   }
+   .review .card .card-body .review-social i{
+   opacity: 0;
+   cursor: pointer;
+   transition: 0.3s;
+   font-size: 15px;
+   }
+   .review .card:hover .card-body .review-social i{
+   transform: translateY(-15px);
+   opacity: 1;
+   }
+   .review .card .card-body .card-text{
+   transition: 0.3s;
+   }
+   .review .card:hover .card-body .card-text{
+   margin-top: 5px;
+   } */
+
+   /*order*/
+   .order{
+      height: 100vh;
+      background-position: center;
+      background-size: cover;
+   }
+   .order img{
+      width: 100px;
+      height: 100px;
+   }
+   .order h1{
+      font-size: 40px;
+   }
+   .order .input p{
+      margin-bottom: -1px;
+      margin-left: 20%;
+      margin-right: 20%;
+   }
+   .order .input input{
+      width: 60%;
+      height: 35px;
+      padding: 0 10px;
+      border: 2px solid #cccccc;
+      background: #eeeeee;
+      outline: none;
+      border-radius: 3px;
+      margin-left: 20%;
+      margin-right: 20%;
+   }
+   .order .input input:focus{
+      border: 2px solid yellow;
+   }
+   .order a{
+      margin-left: 38%;
+      margin-right: 38%;
+   }
+
+   /*team*/
+   .team h1{
+   font-size: 55px;
+   }
+   .team .card .profile img{
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      object-position: center;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+      z-index: 2;
+      transition: 0.4s;
+   }
+   .team .card:hover img{
+      border-radius: 20px;
+      margin-top: -100px;   
+   }
+   .team .card .card-body{
+      position: absolute;
+      top: 20%;
+      transition: 0.4s;
+      opacity: 0;
+
+   }
+   .team .card:hover .card-body{
+      top: 35%;
+      opacity: 1;
+   }
+
+
+   .team .card{
+      width: 240px;
+      height: 235px;
+      border-radius: 50%;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+      transition: 0.4s;
+   }
+   .team .card:hover{
+      border-radius: 20px;
+      height: 320px;
+   }
+
+}
+
+
+

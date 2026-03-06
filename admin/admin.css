@@ -1,0 +1,62 @@
+body{
+   background-color: #f1f1f1;
+}
+.nav-pills li a{
+   margin-top: 5px;
+   background-image: linear-gradient(to right, gold, rgb(255, 153, 0), gold);
+   padding: 10px 20px;
+   transition: background-color 0.3s ease;
+   border-radius: 5px;
+}
+.nav-pills li a:hover{
+   background-image: none;
+   background-color: gold;
+}
+.font-title{
+   font-family: mv boli;
+}
+#logout-button{
+   background-image: linear-gradient(to right,rgb(255, 72, 0), rgb(255, 174, 0),rgb(255, 72, 0));
+}
+@media only screen and (max-width: 767px) {
+   .fa{
+      font-size: 30px;
+      line-height: 1.5;
+
+   }
+   span{
+      font-size: 30px;
+      display:none;
+   }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px){
+   .fa{
+      font-size: 20px;
+      line-height: 2;
+   }
+   span{
+      font-size: 20px;
+      font-weight: bold;
+   }
+}
+
+@media only screen and (min-width: 992px){
+   .fa{
+      font-size: 30px;
+      line-height:1.5;
+
+   }
+   span{
+      font-size: 30px;
+
+   }
+}
+
+@media only screen and (max-width: 360px){
+   .fa{
+      font-size: 20px;
+   }
+}
+
+
